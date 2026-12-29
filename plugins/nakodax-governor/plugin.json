@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nakodax-governor",
+  "version": "0.1.0",
+  "description": "Checks Codex prompts against your organization's rules, scans tool calls and replies for personal data and secrets, and keeps a record as evidence.",
+  "author": {
+    "name": "GovernorAI.studio",
+    "email": "support@governorai.studio",
+    "url": "https://governorai.studio"
+  },
+  "homepage": "https://governorai.studio",
+  "repository": "https://github.com/nakodax/governor-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "nakodax",
+    "governor",
+    "ai-governance",
+    "ai-security",
+    "ai-compliance",
+    "compliance",
+    "audit-log",
+    "pii-detection",
+    "secrets-detection",
+    "data-loss-prevention",
+    "gdpr",
+    "hipaa",
+    "finra",
+    "dpdp",
+    "codex"
+  ],
+  "extensions": {
+    "com.openai": {
+      "hooks": "./hooks/hooks.json",
+      "interface": {
+        "displayName": "NakodaX Governor",
+        "shortDescription": "Compliance checks and records",
+        "longDescription": "Governor checks each prompt against the regulations and policies your organization sets, scans tool calls and replies for personal data and secrets, and keeps a record of every check as evidence. Needs a Governor account.",
+        "developerName": "NakodaX",
+        "category": "Developer Tools",
+        "websiteURL": "https://governorai.studio",
+        "privacyPolicyURL": "https://governorai.studio/privacy",
+        "termsOfServiceURL": "https://governorai.studio/terms",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

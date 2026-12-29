@@ -1,0 +1,20 @@
+{
+  "name": "nakodax",
+  "interface": {
+    "displayName": "NakodaX"
+  },
+  "plugins": [
+    {
+      "name": "nakodax-governor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/nakodax-governor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
